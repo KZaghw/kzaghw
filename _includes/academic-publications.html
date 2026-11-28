@@ -1,0 +1,15 @@
+{% assign papers = site.publications | sort: "date" | reverse %}
+{% assign title_tag = include.title_tag | default: "h2" %}
+<ul class="publication-list">
+  {% for paper in papers %}
+    <li class="publication-entry">
+      {% include academic-paper-meta.html paper=paper %}
+      <{{ title_tag }} class="publication-title">{{ paper.title | escape }}</{{ title_tag }}>
+      <p class="publication-authors">{{ paper.authors | escape }}</p>
+      {% if include.show_excerpts and paper.excerpt %}
+        <p class="publication-excerpt">{{ paper.excerpt | strip_html | escape }}</p>
+      {% endif %}
+      {% include academic-paper-links.html paper=paper %}
+    </li>
+  {% endfor %}
+</ul>

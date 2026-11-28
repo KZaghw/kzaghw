@@ -1,0 +1,10 @@
+{% if include.paper.paperurl or include.paper.slidesurl %}
+  <div class="publication-links">
+    {% if include.paper.paperurl %}
+      <a class="outbound" href="{{ include.paper.paperurl | escape }}">{% if include.paper.paperurl contains '//arxiv.org/' %}arXiv{% else %}Paper{% endif %}<span class="sr-only">: {{ include.paper.title | escape }}</span><span aria-hidden="true">&nearr;</span></a>
+    {% endif %}
+    {% if include.paper.slidesurl %}
+      <a class="outbound" href="{{ include.paper.slidesurl | escape }}">Presentation<span class="sr-only">: {{ include.paper.title | escape }}</span><span aria-hidden="true">&nearr;</span></a>
+    {% endif %}
+  </div>
+{% endif %}

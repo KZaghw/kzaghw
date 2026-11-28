@@ -1,0 +1,5 @@
+<p class="publication-meta">
+  <span>{{ include.paper.date | date: "%Y" }}</span>
+  {% if include.paper.venue %}<span>{{ include.paper.venue | escape }}</span>{% endif %}
+  {% if include.paper.status %}<span class="publication-status{% if include.paper.category == 'published' %} status-published{% endif %}">{{ include.paper.status | escape }}</span>{% endif %}
+</p>

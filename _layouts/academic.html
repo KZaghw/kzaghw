@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="{{ site.locale | slice: 0, 2 }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}">
+  <script src="{{ '/assets/js/academic-theme.js' | relative_url }}"></script>
+  <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="site-width masthead-inner">
+      <a class="site-name" href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>
+        {{ site.author.name | escape }}
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        {% assign nav_url = page.url %}
+        {% if page.collection == 'publications' %}
+          {% assign nav_url = '/publications/' %}
+        {% elsif page.url == '/cv/' %}
+          {% assign nav_url = '/files/Karim_Zaghw_CV.pdf' %}
+        {% endif %}
+        {% for link in site.data.navigation.main %}
+          <a href="{{ link.url | relative_url }}"{% if nav_url == link.url %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>
+        {% endfor %}
+        <button type="button" class="theme-toggle" data-theme-toggle hidden>
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="site-width{% if page.url != '/' %} reading-page{% endif %}{% if page.url == '/research/' %} research-page{% endif %}" tabindex="-1">
+    {% if page.url != '/' %}
+      <header class="page-heading">
+        {% if page.collection == 'publications' %}
+          <a class="back-link" href="{{ '/publications/' | relative_url }}">&larr; Selected Publications</a>
+        {% endif %}
+        <h1>{{ page.title | escape }}</h1>
+        {% if page.collection == 'publications' %}
+          <p class="publication-authors">{{ page.authors | escape }}</p>
+          {% include academic-paper-meta.html paper=page %}
+          {% include academic-paper-links.html paper=page %}
+        {% endif %}
+      </header>
+    {% endif %}
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-width footer-inner">
+      <span>&copy; {{ site.time | date: "%Y" }} {{ site.author.name | escape }}</span>
+      <a href="mailto:{{ site.author.email | escape }}">Email</a>
+    </div>
+  </footer>
+</body>
+</html>

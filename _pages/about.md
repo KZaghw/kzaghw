@@ -1,37 +1,50 @@
 ---
+layout: academic
 permalink: /
 title: "Karim Zaghw"
-author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-I am an MSc student in Computational Neuroscience at the University of Tübingen. I am interested in how learning agents construct useful representations from raw experience: how they discover concepts and causal structure through interaction, choose informative actions, and revise their understanding when it proves insufficient.
+<section class="profile" aria-labelledby="profile-title">
+  <div class="profile-copy">
+    <h1 id="profile-title">{{ site.author.name | escape }}</h1>
+    <p class="profile-role">MSc student in Computational Neuroscience, University of Tübingen</p>
+    <p class="profile-intro">I'm interested in how agents learn about the world through observation and action: how they discover useful concepts, learn what causes what, and choose what to investigate next.</p>
+    <ul class="profile-links" aria-label="Contact and profiles">
+      <li><a href="mailto:{{ site.author.email | escape }}">Email</a></li>
+      <li><a href="{{ site.author.googlescholar | escape }}">Google Scholar</a></li>
+      <li><a href="https://github.com/{{ site.author.github | escape }}">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/{{ site.author.linkedin | escape }}">LinkedIn</a></li>
+    </ul>
+  </div>
+  <img class="profile-portrait" src="{{ site.author.avatar | prepend: '/images/' | relative_url }}" alt="Portrait of {{ site.author.name | escape }}" width="216" height="240">
+</section>
 
-During my master’s, I have worked on Bayesian distributional reinforcement learning, hierarchical generative models, and causal abstraction. These projects have led me toward questions in causal representation learning, abstraction, and decision-making under uncertainty that I would like to pursue in a PhD.
+<section class="home-section" aria-labelledby="work-title">
+  <div class="section-heading">
+    <h2 id="work-title">Current and Recent Work</h2>
+    <a href="{{ '/research/' | relative_url }}">Research interests <span aria-hidden="true">&rarr;</span></a>
+  </div>
+  <div class="work-list">
+    <article class="work-entry">
+      <p class="work-meta">Research assistant &middot; Max Planck Institute for Biological Cybernetics</p>
+      <h3>Bayesian reinforcement learning and planning</h3>
+      <p>My current project explores how to use uncertainty to decide when to stop searching in Bayesian Monte Carlo tree search.</p>
+    </article>
+    <article class="work-entry">
+      <p class="work-meta">MSc rotation &middot; ELLIS Institute Tübingen</p>
+      <h3>Causal abstraction in learned representations</h3>
+      <p>I studied when changing a learned representation preserves the effects of interventions on higher-level concepts.</p>
+    </article>
+  </div>
+</section>
 
-<div class="site-links">
-  <a class="btn btn--primary" href="{{ '/research/' | relative_url }}">Research</a>
-  <a class="btn btn--inverse" href="{{ '/publications/' | relative_url }}">Publications</a>
-  <a class="btn btn--inverse" href="{{ '/files/Karim_Zaghw_CV.pdf' | relative_url }}">Download CV</a>
-</div>
-
-## Current and Recent Research
-
-**Student research assistant (HiWi), Max Planck Institute for Biological Cybernetics.** I am currently working on Bayesian approaches to reinforcement learning and Monte Carlo tree search, with an emphasis on representing epistemic uncertainty and using it during exploration and planning.
-
-**Lab rotation, Robust Machine Learning Group, ELLIS Institute Tübingen.** I studied when block-identifiable learned representations preserve high-level causal abstractions under changes of representation. The resulting manuscript is available as a public preprint and is currently under review.
-
-## Selected Publications
-
-**Weight a Moment: Risk-Aware Exploration with Bayes**<br>
-Karim Zaghw, Peter Dayan, Georgy Antonov. Published in *Reinforcement Learning Journal*, vol. 7 (RLC 2026). [Paper](https://rlj.org/papers/zaghw2026weight)
-
-**Renormalising Generative Models for Active Inference: Foundations, Derivations, and Verification**<br>
-Karim Zaghw, Andrew Pashea, Marc Pritsch, Wouter Nuijten, Karl Friston, Lancelot Da Costa. Accepted at IWAI 2026; Springer CCIS proceedings forthcoming. [arXiv](https://arxiv.org/abs/2608.09512)
-
-**When Do Learned Blocks Preserve Causal Meaning? Block Identifiability and Constructive Causal Abstractions**<br>
-Karim Zaghw, Wieland Brendel, Patrik Reizinger. Preprint; under review. [arXiv](https://arxiv.org/abs/2610.18155)
-
-[View selected publications]({{ '/publications/' | relative_url }})
+<section class="home-section" aria-labelledby="papers-title">
+  <div class="section-heading">
+    <h2 id="papers-title">Selected Publications</h2>
+    <a href="{{ '/publications/' | relative_url }}">Publication details <span aria-hidden="true">&rarr;</span></a>
+  </div>
+  {% include academic-publications.html title_tag="h3" %}
+</section>

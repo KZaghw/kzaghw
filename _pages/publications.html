@@ -1,22 +1,8 @@
 ---
-layout: archive
+layout: academic
 title: "Selected Publications"
 permalink: /publications/
-author_profile: true
 ---
 
-<p>Selected published work, accepted papers, and public preprints. A fuller publication record is available on <a href="{{ site.author.googlescholar }}">Google Scholar</a>.</p>
-
-{% assign publication_posts = site.publications | sort: "date" | reverse %}
-{% for post in publication_posts %}
-  <article class="publication-entry">
-    <h2>{{ post.title }}</h2>
-    <p class="publication-authors">{{ post.authors }}</p>
-    <p><strong>{{ post.status }}</strong>{% if post.venue %} · {{ post.venue }}{% endif %}</p>
-    {% if post.excerpt %}<p>{{ post.excerpt }}</p>{% endif %}
-    <p class="publication-links">
-      {% if post.paperurl %}<a href="{{ post.paperurl }}">Paper</a>{% endif %}
-      {% if post.slidesurl %}<a href="{{ post.slidesurl }}">Presentation</a>{% endif %}
-    </p>
-  </article>
-{% endfor %}
+<p class="publication-intro">Find additional work and citations on <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>.</p>
+{% include academic-publications.html show_excerpts=true %}
