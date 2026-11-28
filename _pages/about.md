@@ -11,7 +11,7 @@ redirect_from:
   <div class="profile-copy">
     <h1 id="profile-title">{{ site.author.name | escape }}</h1>
     <p class="profile-role">MSc student in Computational Neuroscience, University of Tübingen</p>
-    <p class="profile-intro">I'm interested in how agents learn about the world through observation and action: how they discover useful concepts, learn what causes what, and choose what to investigate next.</p>
+    <p class="profile-intro">I'm interested in how agents learn causal representations from sensory observations and interaction, and how they use those representations to design informative experiments.</p>
     <ul class="profile-links" aria-label="Contact and profiles">
       <li><a href="mailto:{{ site.author.email | escape }}">Email</a></li>
       <li><a href="{{ site.author.googlescholar | escape }}">Google Scholar</a></li>
@@ -31,12 +31,12 @@ redirect_from:
     <article class="work-entry">
       <p class="work-meta">Research assistant &middot; Max Planck Institute for Biological Cybernetics</p>
       <h3>Bayesian reinforcement learning and planning</h3>
-      <p>My current project explores how to use uncertainty to decide when to stop searching in Bayesian Monte Carlo tree search.</p>
+      <p>I'm developing stopping rules for Bayesian Monte Carlo tree search that use posterior uncertainty to assess the value of further search.</p>
     </article>
     <article class="work-entry">
       <p class="work-meta">MSc rotation &middot; ELLIS Institute Tübingen</p>
       <h3>Causal abstraction in learned representations</h3>
-      <p>I studied when changing a learned representation preserves the effects of interventions on higher-level concepts.</p>
+      <p>I studied when reparameterizing a learned representation preserves causal abstractions, including the effects of interventions on abstract variables.</p>
     </article>
   </div>
 </section>

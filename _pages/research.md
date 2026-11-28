@@ -4,16 +4,16 @@ title: "Research Interests"
 permalink: /research/
 ---
 
-How can an agent discover useful concepts from what it sees and does, learn how they are causally related, and use that knowledge to decide what to try next?
+How can an agent discover causal variables from sensory experience, learn the mechanisms that relate them, and design experiments to improve its model?
 
-## What should an agent represent?
+## Causal representation learning
 
-Two objects may look alike but respond differently when pushed. I'm interested in how an agent discovers distinctions like that from experience, and which ones it needs to keep to predict the effects of new actions.
+Two objects may look alike yet respond differently to the same action. I'm interested in how agents infer latent properties from such differences, and which distinctions a representation needs to preserve to predict the effects of new interventions.
 
-## What can it learn by acting?
+## Learning through intervention
 
-I want to understand how an agent learns what its actions affect, and how it might combine those actions into useful experiments. A partial model can suggest what to try next; the outcome can show where that model needs to change.
+I want to understand how agents learn which variables their actions affect and how they can combine actions into experiments. A partial causal model can guide experiment design, and the results can refine the model or the variables it uses.
 
-## How can we test what it learned?
+## Theory and experiments
 
-The work I enjoy combines a precise conceptual question with mathematical analysis and careful implementation. I like using theory to clarify what an agent can infer from the information it has, and experiments to see how its model holds up under new interventions or tasks.
+The work I enjoy combines a precise conceptual question with mathematical analysis and careful implementation. I like using theory to ask what is identifiable from the available observations and interventions, and experiments to test whether learned representations generalize to new interventions or tasks.
