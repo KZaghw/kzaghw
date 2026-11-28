@@ -11,7 +11,7 @@ redirect_from:
   <div class="profile-copy">
     <h1 id="profile-title">{{ site.author.name | escape }}</h1>
     <p class="profile-role">MSc student in Computational Neuroscience, University of Tübingen</p>
-    <p class="profile-intro">I'm interested in how agents learn causal representations from sensory observations and interaction, and how they use those representations to design informative experiments.</p>
+    <p class="profile-intro">I'm interested in how agents learn causal models through interaction. I want to understand how they discover causal variables from sensory observations, learn what their actions affect, and use those actions to design experiments.</p>
     <ul class="profile-links" aria-label="Contact and profiles">
       <li><a href="mailto:{{ site.author.email | escape }}">Email</a></li>
       <li><a href="{{ site.author.googlescholar | escape }}">Google Scholar</a></li>
